@@ -31,4 +31,18 @@ Enseguida haz clic en Close issue
 Debe ser dentro de 5 minutos
 
 ✅ Esto cumple el requisito del badge Quickdraw
-(cerrar un issue o PR en menos de 5 minutos) ​1​
+(cerrar un issue o PR en menos de 5 minutos)
+
+4. Revisa tu perfil
+
+Ve a tu perfil de GitHub
+Busca la sección Achievements
+Puede tardar unos minutos en aparecer
+
+
+🧠 ¿Por qué este badge es bueno para empezar?
+Porque no es solo un “truco”, realmente estás aprendiendo:
+
+Cómo gestionar tareas (issues)
+Cómo funcionan los repositorios
+Cómo empezar a trabajar con GitHub
