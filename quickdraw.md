@@ -1,4 +1,4 @@
-✅ Paso 2: Plan para tu primer badge (Quickdraw)
+✅ Plan para tu primer badge (Quickdraw)
 🎯 Objetivo
 Ganar tu primer badge en menos de 10 minutos
 🧠 Qué vas a aprender
