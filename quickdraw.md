@@ -43,6 +43,6 @@ Puede tardar unos minutos en aparecer
 🧠 ¿Por qué este badge es bueno para empezar?
 Porque no es solo un “truco”, realmente estás aprendiendo:
 
-Cómo gestionar tareas (issues)
-Cómo funcionan los repositorios
-Cómo empezar a trabajar con GitHub
+ - Cómo gestionar tareas (issues)
+ - Cómo funcionan los repositorios
+ - Cómo empezar a trabajar con GitHub
